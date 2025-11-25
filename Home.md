@@ -1,4 +1,4 @@
-# **AutoCare+ (Posible nombre) — Aplicacición de Cuidado para Vehículos**
+# **AutoCare — Aplicacición de Cuidado para Vehículos**
 
 **Integrantes:** Daniel Esquinas
 
